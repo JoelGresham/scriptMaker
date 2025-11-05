@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Script Maker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚀 Script Maker</h1>
+            <p>Create Windows desktop scripts for launching project environments</p>
+        </header>
+
+        <div class="main-content">
+            <!-- Existing Configurations Sidebar -->
+            <aside class="sidebar">
+                <h2>Saved Configurations</h2>
+                <div id="configList" class="config-list">
+                    <p class="empty-state">No configurations yet</p>
+                </div>
+            </aside>
+
+            <!-- Configuration Form -->
+            <main class="form-container">
+                <div class="form-header">
+                    <h2>Configure Project Script</h2>
+                    <button id="newConfigBtn" class="btn btn-secondary">New Configuration</button>
+                </div>
+
+                <form id="configForm">
+                    <!-- Project Name -->
+                    <div class="form-group">
+                        <label for="projectName">Project Name *</label>
+                        <input
+                            type="text"
+                            id="projectName"
+                            name="name"
+                            placeholder="e.g., makeforme"
+                            required
+                        >
+                        <small>This will be used as the script filename and shortcut name</small>
+                    </div>
+
+                    <!-- Terminal Tabs Section -->
+                    <section class="section">
+                        <div class="section-header">
+                            <h3>🖥️ Windows Terminal Tabs</h3>
+                            <button type="button" id="addTabBtn" class="btn btn-small">+ Add Tab</button>
+                        </div>
+                        <div id="terminalTabs" class="tabs-container">
+                            <!-- Terminal tabs will be added here -->
+                        </div>
+                    </section>
+
+                    <!-- Chrome URLs Section -->
+                    <section class="section">
+                        <div class="section-header">
+                            <h3>🌐 Chrome URLs</h3>
+                            <button type="button" id="addUrlBtn" class="btn btn-small">+ Add URL</button>
+                        </div>
+                        <div id="chromeUrls" class="urls-container">
+                            <!-- Chrome URLs will be added here -->
+                        </div>
+                    </section>
+
+                    <!-- Action Buttons -->
+                    <div class="action-buttons">
+                        <button type="submit" class="btn btn-primary">💾 Save Configuration</button>
+                        <button type="button" id="generateBtn" class="btn btn-success" disabled>
+                            ⚡ Generate Script
+                        </button>
+                        <button type="button" id="shortcutBtn" class="btn btn-success" disabled>
+                            🔗 Create Desktop Shortcut
+                        </button>
+                        <button type="button" id="deleteBtn" class="btn btn-danger" disabled>
+                            🗑️ Delete
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Status Messages -->
+                <div id="statusMessage" class="status-message hidden"></div>
+            </main>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

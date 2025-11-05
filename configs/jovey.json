@@ -1,0 +1,29 @@
+{
+  "name": "jovey",
+  "terminal": {
+    "tabs": [
+      {
+        "name": "Claude",
+        "directory": "",
+        "command": ""
+      },
+      {
+        "name": "npm run dev",
+        "directory": "",
+        "command": ""
+      },
+      {
+        "name": "scripts",
+        "directory": "",
+        "command": ""
+      }
+    ]
+  },
+  "chrome": {
+    "urls": [
+      "http://localhost:8000/api/v1/status",
+      "http://localhost:5173/",
+      "https://supabase.com/dashboard/project/ekkrlbnefvhtsmbueram/sql/2e7cd62e-01da-404b-9951-e2e96954b6ae"
+    ]
+  }
+}
